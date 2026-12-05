@@ -1,3 +1,9 @@
+> **Архив / Archived project:** Проект больше не сопровождается. Новых обновлений, исправлений и релизов не планируется. Репозиторий оставлен для истории и возможного форка.
+>
+> **Archived:** This project is no longer maintained. No further updates, fixes, or releases are planned. This repository is retained for reference and possible forks.
+
+---
+
 # BlueOS semi-port for Redmi Note 10
 
 **Status: not build-ready — device-tree forward-port and source integration are still missing.**
